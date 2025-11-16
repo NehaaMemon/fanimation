@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>About Us-Fanimation</title>
+	<!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+<!-- jQuery library -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<link rel="stylesheet" type="text/css" href="About.css">
+</head>
+<body> <div class="navigation">
+        <div class="container-fluid">
+            <!-- <nav class="navbar navbar-default"> -->
+                <div class="container-fluid">
+                  <div class="navbar-header">
+
+<a href="../home.html"><img src="Group 1.PNG" height="50px" class="image"></a>
+
+
+	 
+
+
+		<ul class="nav navbar-nav navbar-right">
+		<li class="box1" style="color: #009ACE !important; position: absolute !important; right: 10px !important"><button class="btn"><span class="glyphicon glyphicon-align-justify"></span></button></li>
+		</ul>
+	</div>
+  </div>
+		<ul class="nav nav-bar nav main">
+			<li><a href="../home.html">Home</a></li>
+			<li><a href="../Products/Product.html">Product</a></li>
+			<li><a href="../gallery.html">Gallery</a></li>
+			<li><a href="../Contact/Contact.html">Contact Us</a></li>
+			<li><a href="about.html">About Us</a></li>
+			 
+		</ul> 
+		
+		<div class="topnav">
+			<!-- <input type="text" placeholder="Search.." ><i class="fa fa-search" style="color:grey;float:right;margin-right: -206px;margin-top: -28px; font-size: 20px;"></i> -->
+			<!-- <a href=""><img src="sign-up.png" class="sign"></a> -->
+			<span class="glyphicon glyphicon-shopping-cart my-cart-icon" style="float: right ;margin-top: -29px;color: white; font-size: 24px;"><span class="badge badge-notify my-cart-badge"></span></span>
+		</div>
+	</div>
+	</div>
+</header>
+
+
+
+
+<script src="jquery-2.2.3.min.js"></script>
+<script src="bootstrap.min.js"></script>
+<script src="jquery.mycart.min.js"></script>
+
+
+	<script>
+$(document).ready(function(){
+  $(".box1").click(function(){
+    	$(".main").slideToggle();
+    });
+            $(".dropdown").click(function(){
+                $(".dropdown-menu").slideToggle();
+            });
+             $(function () {
+
+  var goToCartIcon = function($addTocartBtn){
+    var $cartIcon = $(".my-cart-icon");
+    var $image = $('<img width="30px" height="30px" src="' + $addTocartBtn.data("image") + '"/>').css({"position": "fixed", "z-index": "999"});
+    $addTocartBtn.prepend($image);
+    var position = $cartIcon.position();
+    $image.animate({
+      top: position.top,
+      left: position.left
+    }, 500 , "linear", function() {
+      $image.remove();
+    });
+  }
+
+  $('.my-cart-btn').myCart({
+    classCartIcon: 'my-cart-icon',
+    classCartBadge: 'my-cart-badge',
+    affixCartIcon: true,
+    checkoutCart: function(products) {
+      $.each(products, function(){
+      	window.open("../Checkout2.html","_self");
+        // console.log(this);
+      });
+    },
+    clickOnAddToCart: function($addTocart){
+      goToCartIcon($addTocart);
+    },
+    getDiscountPrice: function(products) {
+      var total = 0;
+      $.each(products, function(){
+        total += this.quantity * this.price;
+      });
+      return total * 0.5;
+    }
+  });
+
+});
+  });
+        
+
+</script>
+	<div class="AA1">
+		
+</div>
+<center><h1 class="AA6">Contact US</h1></center>
+
+<div class="container">
+	<div class="row">
+		<div class="col-md-6">
+			<center><img class="Fan" src="Hanging fan.jpg" width="80%"></center>
+		</div>
+		<div class="col-md-6">
+			<h2 class="AA2">OUR GOAL</h2>
+			<br>
+			<p class="AA7">Our goal is to go beyond the expectation of our customers by providing them, products of outstanding quality and greater value, to extend presence in international market through innovative technology and make the FNM brand an icon and symbol of quality on the map of this worldOur goal is to go beyond the expectation of our customers by providing them, products of outstanding quality and greater value, to extend presence in international market through innovative technology and make the FNM brand an icon and symbol of quality on the map of this world</p>
+		</div>
+	</div>
+	<br>
+	<hr>
+
+	<div class="row">
+		<div class="col-md-6">
+			<h2 class="AA3">OUR INVENTION</h2>
+			<p class="AA8">It all started with a humble beginning in 2006, when our founding Mohammad Hassan laid the foundation of what was soon to become the industry leader and the namesake for high quality products – a company named FNM Fans. Ever since, our products have been able to deliver on the promise of lifetime partnership.It all started with a humble beginning in 2006, when our founding Mohammad Hassan laid the foundation of what was soon to become the industry leader and the namesake for high quality products – a company named FNM Fans. Ever since, our products have been able to deliver on the promise of lifetime partnership. </p>
+		</div>
+		<div class="col-md-6">
+			<center><img class="fan" src="Table fan.jpg" width="60%"></center>
+		</div>
+	</div>
+</div>
+<br>
+<br>
+<br>
+
+<div class="container">
+	<div class="row">
+		<div class="col-md-4">
+			<h2 class="AA9">Our Work Quality</h2>
+
+			<h4>We Provide 100% of Our Services</h4>
+			
+		</div>
+
+		<div class="col-md-4">
+			<h5 class="BB1">Trusted Customers</h5>
+			<div class="AA10">
+				<center><h6 class="CC1">100%</h6></center>
+				
+			</div>
+
+
+			<h5 class="BB2">Testimonials Reviews</h5>
+			<div class="AA11">
+				
+				<center><h6 class="CC2">80%</h6></center>
+				
+			</div>
+
+
+			<h5 class="BB3">Compliance and Planning</h5>
+			<div class="AA12">
+				
+				<center><h6 class="CC3">60%</h6></center>
+			</div>
+			
+		</div>
+		
+		<div class="col-md-4">
+			<h5 class="BB4">Top-level Qualities</h5>
+			<div class="AA13">
+				
+				<center><h6 class="CC4">90%</h6></center>
+			</div>
+
+
+			<h5 class="BB5">Affordable Cost</h5>
+			<div class="AA14">
+				<center><h6 class="CC5">40%</h6></center>
+			</div>
+
+
+			<h5 class="BB6">Reliable Services</h5>
+			<div class="AA15">
+				
+				<center><h6 class="CC6">70%</h6></center>
+			</div>
+			
+		</div>
+	</div>
+</div>
+<br>
+<br>
+<br>
+<div class="row">
+	<div class="col-md-6">
+<div class="carousel slide" data-ride="carousel" id="MyCarousel" >
+
+	<ol class="carousel-indicators"> 
+		<li class="carousel-indicator active"  data-target="#MyCarousel" data-slide-to="0"></li>
+		<li class="carousel-indicator " data-target="#MyCarousel" data-slide-to="1"></li>
+		<li class="carousel-indicator " data-target="#MyCarousel" data-slide-to="2"></li>
+
+	</ol>
+<div class="carousel-inner">
+		<div class="item active">
+			<div class="ZZ1">
+			<div class="container">
+				<div class="row">
+						<div class="col-md-6">
+				<center><img class="" src="Image6.png" loop="" width="70%"></center>
+				</div>
+				</div>
+			</div>
+			</div>
+			</div>
+
+			<div class="item">
+				<div class="ZZ2">
+					<div class="container">
+					<div class="row">
+						<div class="col-md-6">
+				<center><img class="" src="Image5.png" loop="" width="50%"></center>
+				</div>
+				</div>
+				</div>
+				</div>
+				</div>
+
+				<div class="item">
+				<div class="ZZ3">
+					<div class="container">
+					<div class="row">
+						<div class="col-md-6">
+					<center><img class="" src="Image7.png" width="70%"></center>
+				</div>
+				</div>
+				</div>
+				</div>
+				</div>
+				</div>
+			<a href="" class="carousel-control left" data-slide="prev" data-target="#MyCarousel"><i class="glyphicon glyphicon-chevron-left"></i></a>
+			<a href="" class="carousel-control right" data-slide="next" data-target="#MyCarousel"><i class="glyphicon glyphicon-chevron-right"></i></a>
+</div>
+</div>
+<div class="container">
+
+<div class="col-md-6">
+	<img class="II1" src="Untitled__8_-removebg-preview.png">
+	<br>
+	<br>
+	<div>
+	<h1 class="II3">Our Services</h1>
+	<h3 class="II2">Is be upon sang fond must shew. Really boy law county she unable her sister. Feet you off its like like six. Among sex are leave law built now.Is be upon sang fond must shew. Really boy law county she unable her sister. Feet you off its like like six. Among sex are leave law built now.</h3>
+	<br>
+	<br>
+	<h4></h4>
+	
+</div>
+
+</div>
+	</div>
+	</div>
+
+<footer>
+	<div class="footer">
+		<center><a href="../home.html"><img src="Group 1.png" class="logo"></a>
+		<div class="container">
+			<div class="col-md-1"></div>
+			<a href="../home.html"><div class="col-md-2 links">Home</div></a>
+			<a href="../Products/Product.html"><div class="col-md-2 links">Products</div></a>
+			<a href="../gallery.html"><div class="col-md-2 links">Gallery</div></a>
+			<a href="about.html"><div class="col-md-2 links">About Us</div></a>
+			<a href="../Contact/Contact.html"><div class="col-md-2 links">Contact Us</div></a>
+		</div>			
+		<br><br>
+		<a href="https://www.facebook.com/"><img src="facebook.png" width="2.5%"></a>&nbsp;
+		<a href="https://www.instagram.com/"><img src="instagram.png" width="2.5%"></a>&nbsp;
+		<a href="https://twitter.com/?lang=en"><img src="twitter-sign.png" width="2.5%"></a>&nbsp;
+		<a href="https://pk.linkedin.com/"><img src="linkedin-logo.png" width="2.5%"></a></center>
+	</div>
+</footer>
+
+			
+</body>
+</html>

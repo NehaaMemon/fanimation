@@ -1,0 +1,75 @@
+@font-face{
+	src: url("couture-bld.otf");
+	font-family: "myfont";
+}
+
+
+@font-face{
+	src: url("Aileron-SemiBold.otf");
+	font-family: "firstfont";
+}
+
+
+.line{
+
+    color: white;
+    font-size: 30px;
+    padding: 13px;
+    width: 100%;
+     height: 70px; 
+    background-color: #852727;
+    font-family: firstfont;
+
+}
+.ipt{
+	background-color: #ddd;
+	height: 40px;
+	width: 80%;
+	border: 1px;
+}
+.com{
+	background-color: #ddd;
+	width: 87%;
+	height: 40px;
+	border: 1px;
+}
+.left{
+	margin-left: 14px;
+}
+.tb1{
+height: 30px;
+	}
+
+.icon{
+	width: 5px;
+height: 18px;
+color: white;
+}
+.mytable{
+	padding: 25px;
+}
+.table>tbody>tr>td, .table>tbody>tr>th, .table>tfoot>tr>td, .table>tfoot>tr>th, .table>thead>tr>td, .table>thead>tr>th {
+    padding: 20px;
+    line-height: 1.42857143;
+    vertical-align: top;
+    border-top: 1px solid #ddd;}
+
+.btn3{
+	background-color: #852727;
+	width: 50%;
+	color: white;
+	height: 50px;
+	margin-right: 50px;
+}
+.hdcolor{
+	color: #852727;
+    font-family: "firstfont";
+    font-weight: bolder;
+    }
+.drop{
+background-color: #ddd;
+	width: 87%;
+	height: 40px;
+	border: 1px	;
+	margin-left: 15px;
+}

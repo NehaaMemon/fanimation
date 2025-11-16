@@ -1,0 +1,278 @@
+@font-face{
+    font-family: "myfont";
+ src: url("couture-bld.otf");
+}
+@font-face{
+    font-family: "firstfont";
+ src: url("Aileron-SemiBold.otf");
+}
+.navigation{
+    background-color: #852727 !important;
+/*    box-shadow: 0px 0px 2px 0px #333;*/
+}
+.image{
+    margin-top: 7px;
+}
+
+.nav li a .fan{
+   
+    color: white!important;
+    font-family: myfont;
+    font-size: 16px;
+    padding: 25px 25px;
+}
+.navbar-right{
+    display: none;
+}
+.main{
+    display: flex;
+
+}
+@media screen and (max-width: 780px) {
+.text{
+    margin-top: -200px !important;*/
+}
+.small-1{
+    display: none !important;
+}
+
+.main{
+/*  display: none;*/
+}
+.navbar-right{
+    display: none;
+}
+.navbar-nav {
+    float: left;
+    margin: 0;
+}
+.topnav{
+    display: none;
+}
+.tone{
+    width: 20% !important;
+    margin-right: -212px !important;
+}
+.base{
+    font-size: 15px !important;
+}
+
+.bold{
+    margin: 0px !important;
+    height: 103px !important; 
+}
+}
+@media screen and (max-width: 480px) {
+.text{
+    margin-top: -140px !important;
+    font-size: 30px;
+}
+.base{
+    font-size: 10px !important;
+
+}
+.main{
+display:none ;
+}
+.navbar-brand{
+    font-size: 20px !important ;
+/*  padding: 10px;*/
+}
+.navbar-right{
+    display: block;
+}
+.main{
+    margin-top:0px !important;
+}
+.topnav{
+    display: none;
+}
+.base{
+    font-size: 15px;
+}
+.sign{
+    display: none;
+}
+
+
+}
+.nav {
+    padding-left: 0;
+    margin-bottom: 0;
+    list-style: none;
+}
+.main{
+    margin-top: -54px;
+    margin-left: 20px;
+ 
+
+}
+.p-1{
+font-family: firstfont;
+    color: grey;
+
+}
+.topnav input[type=text] {
+  float: right;
+  padding: 6px;
+  border: none;
+  margin-top: -34px;
+  margin-right: 111px;
+  font-size: 17px;
+  border-radius: 10px;
+}
+
+
+
+
+   .nav>li>a:focus, .nav>li>a:hover {
+    text-decoration: none;
+    background-color: #9c4545 !important;
+}
+.nav>li>a {
+    text-decoration: none;
+    /*background-color: #eee;*/
+    color: white !important;
+    font-family: myfont;
+}
+
+a {
+    color: #95a2ac !important;
+    text-decoration: none !important;
+}
+.detail-1{
+    color:  #95a2ac ;
+    font-family: firstfont;
+}
+.bold-klinch{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    align-content: flex-start;
+    margin: 15px;
+    height: 203px;
+    flex-direction: row-reverse;
+    flex-wrap: nowrap;
+    width: 90%;
+}
+.bold{
+  
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    align-content: flex-start;
+    margin: 15px;
+    height: 193px;
+    flex-direction: row-reverse;
+    flex-wrap: nowrap;
+}
+.bold-1{
+     display: grid;
+    justify-content: space-around;
+    align-content: center;
+    justify-items: start;
+    align-items: center;
+}
+.ceil-1{
+    
+/*    width: 0.6rem;*/
+/*    height: 0.6rem !important;*/
+    cursor: pointer;
+    text-align: center;
+    border: 1px solid #dddddd;
+    box-sizing: border-box;
+    overflow: hidden;
+ height: 50px;
+ 
+}
+.small-1{
+    display: none !important;
+}
+
+.h2-1{
+    font-family: myfont;
+}
+.under{
+    font-family: firstfont;
+    font-size: 20px;
+}
+.grey{
+    color: grey;
+}
+
+.base{
+    width: 35%;
+    background-color: #85272700;
+
+/*    display: none;*/
+font-family: firstfont;
+    color: #852727;
+    text-align: center !important;
+    border: 1px solid #852727;
+    font-size: 10px;
+
+    transition: 0.6s;
+    transition-duration: 0.6s;
+    transition-timing-function: ease-in;
+    transition-delay: 0s;
+    transition-property: all;
+
+}
+.base:hover{
+    transform: scale(1.1) !important;
+    background-color: #852727;
+    color: white;
+    
+}
+.tone{
+    
+    width: 15%;
+    background-color: #85272700;
+
+font-family: firstfont;
+    color: #852727;
+    text-align: center !important;
+    border: 1px solid #852727;
+    font-size: 15px;
+border-radius: 5px;
+    transition: 0.6s;
+    transition-duration: 0.6s;
+    transition-timing-function: ease-in;
+    transition-delay: 0s;
+    transition-property: all;
+
+}
+.tone:hover{
+    transform: scale(1.1) !important;
+    background-color: #852727;
+    color: white;
+    
+}
+/*.commant{
+    font-family: myfont;
+    border-bottom: 1px solid #852727 ;
+font-size: 20px;
+  padding: 5px 0;
+  display: inline-block;
+  
+}*/
+.st-1{
+    color: blue ;
+}
+.nation{
+    list-style: none;
+    margin-left: -36px;
+}
+.price{
+     font-family: firstfont;
+    color: #852727;
+    font-weight: bold;
+    font-size: 20px;
+}
+.dc{
+    font-weight: bold;
+    color: black;
+}

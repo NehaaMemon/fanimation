@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link rel="stylesheet" type="text/css" href="style-s.css">
+	   <!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+<!-- jQuery library -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+
+
+<link rel="stylesheet" href="bootstrap.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js" integrity="sha512-STof4xm1wgkfm7heWqFJVn58Hm3EtS31XFaagaa8VMReCXAkQnJZ+jEy8PCC/iT18dFy95WcExNHFTqLyp72eQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<!-- <script src="jquery.min.js"></script> -->
+<!-- <script src="bootstrap.min.js"></script> -->
+<script src="jquery.mycart.min.js"></script>
+
+
+
+</head>
+<body>
+<header>
+	 <div class="navigation">
+        <div class="container-fluid">
+            <!-- <nav class="navbar navbar-default"> -->
+                <div class="container-fluid">
+                  <div class="navbar-header">
+
+<img src="Group 1.PNG" height="50px" class="image">
+
+
+	 
+
+
+		<ul class="nav navbar-nav navbar-right">
+		<li class="box1" style="color: #009ACE !important; position: absolute !important; right: 10px !important"><button class="btn"><span class="glyphicon glyphicon-align-justify"></span></button></li>
+		</ul>
+	</div>
+  </div>
+		<ul class="nav nav-bar nav main">
+			<li><a href="">Home</a></li>
+			<li class="dropdown "><a href="" data-toggle="dropdown">Product<span class="caret"></span></a>
+				<ul class="dropdown-menu drop">
+					<li><a href="Product.html" class="fan">All Products</a></li>
+					<li><a href="" class="fan"> Ceiling Fans</a></li>
+<li><a href="" class="fan">Pedestal fans </a></li>
+<li><a href="" class="fan"> Wall Fans</a></li>
+	<li><a href="" class="fan">Exhaust Fans</a></li>
+		</ul>
+			</li>
+			<li><a href="">Contact Us</a></li>
+			<li><a href="">About Us</a></li>
+			 
+		</ul> 
+		
+		<div class="topnav">
+			<input type="text" placeholder="Search.." ><i class="fa fa-search" style="color:grey;float:right;margin-right: -206px;margin-top: -28px; font-size: 20px;"></i>
+			<!-- <a href=""><img src="sign-up.png" class="sign"></a> -->
+			<span class="glyphicon glyphicon-shopping-cart my-cart-icon" style="float: right ;margin-top: -29px;color: white; font-size: 24px;margin-right: -304px;"><span class="badge badge-notify my-cart-badge"></span></span>
+		</div>
+	</div>
+	</div>
+</header>
+
+
+
+
+<script src="jquery-2.2.3.min.js"></script>
+<script src="bootstrap.min.js"></script>
+<script src="jquery.mycart.min.js"></script>
+
+
+	<script>
+$(document).ready(function(){
+  $(".box1").click(function(){
+    	$(".main").slideToggle();
+    });
+            $(".dropdown").click(function(){
+                $(".dropdown-menu").slideToggle();
+            });
+             $(function () {
+
+  var goToCartIcon = function($addTocartBtn){
+    var $cartIcon = $(".my-cart-icon");
+    var $image = $('<img width="30px" height="30px" src="' + $addTocartBtn.data("image") + '"/>').css({"position": "fixed", "z-index": "999"});
+    $addTocartBtn.prepend($image);
+    var position = $cartIcon.position();
+    $image.animate({
+      top: position.top,
+      left: position.left
+    }, 500 , "linear", function() {
+      $image.remove();
+    });
+  }
+
+  $('.my-cart-btn').myCart({
+    classCartIcon: 'my-cart-icon',
+    classCartBadge: 'my-cart-badge',
+    affixCartIcon: true,
+    checkoutCart: function(products) {
+      $.each(products, function(){
+      	window.open("login.html","_self");
+        // console.log(this);
+      });
+    },
+    clickOnAddToCart: function($addTocart){
+      goToCartIcon($addTocart);
+    },
+    getDiscountPrice: function(products) {
+      var total = 0;
+      $.each(products, function(){
+        total += this.quantity * this.price;
+      });
+      return total * 0.5;
+    }
+  });
+
+});
+  });
+        
+
+</script>
+</body>
+</html>

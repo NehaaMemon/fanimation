@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>CONTACT US-FANIMATION</title>
+	<!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+<!-- jQuery library -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<link rel="stylesheet" type="text/css" href="Contact.css">
+</head>
+<body>
+	<header>
+	 <div class="navigation">
+        <div class="container-fluid">
+            <!-- <nav class="navbar navbar-default"> -->
+                <div class="container-fluid">
+                  <div class="navbar-header">
+<a href="../home.html"><img src="Group 1.PNG" height="50px" class="image"></a>
+
+
+	 
+
+
+		<ul class="nav navbar-nav navbar-right">
+		<li class="box1" style="color: #009ACE !important; position: absolute !important; right: 10px !important"><button class="btn"><span class="glyphicon glyphicon-align-justify"></span></button></li>
+		</ul>
+	</div>
+  </div>
+		<ul class="nav nav-bar nav main">
+			<li><a href="../home.html">Home</a></li>
+			<li><a href="../Products/Product.html">Product</a>
+			</li>
+			<li><a href="../gallery.html">Gallery</a></li>
+			<li><a href="Contact.html">Contact Us</a></li>
+			<li><a href="../ABOUT US/about.html">About Us</a></li>
+			 
+		</ul> 
+		
+		<div class="topnav">
+			<!-- <input type="text" placeholder="Search.." ><i class="fa fa-search" style="color:grey;float:right;margin-right: -206px;margin-top: -28px; font-size: 20px;"></i> -->
+			<!-- <a href=""><img src="sign-up.png" class="sign"></a> -->
+			<span class="glyphicon glyphicon-shopping-cart my-cart-icon" style="float: right ;margin-top: -29px;color: white; font-size: 24px;"><span class="badge badge-notify my-cart-badge"></span></span>
+		</div>
+	</div>
+	</div>
+</header>
+
+
+
+
+<script src="jquery-2.2.3.min.js"></script>
+<script src="bootstrap.min.js"></script>
+<script src="jquery.mycart.min.js"></script>
+
+
+	<script>
+$(document).ready(function(){
+  $(".box1").click(function(){
+    	$(".main").slideToggle();
+    });
+            $(".dropdown").click(function(){
+                $(".dropdown-menu").slideToggle();
+            });
+             $(function () {
+
+  var goToCartIcon = function($addTocartBtn){
+    var $cartIcon = $(".my-cart-icon");
+    var $image = $('<img width="30px" height="30px" src="' + $addTocartBtn.data("image") + '"/>').css({"position": "fixed", "z-index": "999"});
+    $addTocartBtn.prepend($image);
+    var position = $cartIcon.position();
+    $image.animate({
+      top: position.top,
+      left: position.left
+    }, 500 , "linear", function() {
+      $image.remove();
+    });
+  }
+
+  $('.my-cart-btn').myCart({
+    classCartIcon: 'my-cart-icon',
+    classCartBadge: 'my-cart-badge',
+    affixCartIcon: true,
+    checkoutCart: function(products) {
+      $.each(products, function(){
+      	window.open("../Checkout2.html","_self");
+        // console.log(this);
+      });
+    },
+    clickOnAddToCart: function($addTocart){
+      goToCartIcon($addTocart);
+    },
+    getDiscountPrice: function(products) {
+      var total = 0;
+      $.each(products, function(){
+        total += this.quantity * this.price;
+      });
+      return total * 0.5;
+    }
+  });
+
+});
+  });
+        
+
+</script><br>
+	<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <!-- Bootstrap CSS CDN (Assuming Bootstrap 3) -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <!-- Custom CSS Link -->
+    <link rel="stylesheet" href="contact-styles.css"> 
+</head>
+<body>
+
+    <!-- CONTACT US SECTION -->
+	 	<div class="AA1">
+		
+</div>
+    <section id="contact-us-page">
+        <div class="container">
+            <h2 class="section-title text-center"><b>CONTACT US</b></h2>
+            <br><br>
+            <div class="row">
+                <div class="col-lg-6 col-md-6 col-sm-12 contact-info-column">
+                    <p class="contact-text">Our team would love to hear from you, feel free to call or email us. We’ll be more than happy to help in any way we can.Spinning the cool around the world.It’s what keeps you cool and refreshed.The power that surprises you.</p>
+                    <br>
+                    <p class="contact-text address-block">
+                        FNM-FANIMATION INC.<br>
+                        10983 Bennett Parkway<br>
+                        Zionsville, IN 46077<br>
+                        Fax: 866.482.5215
+                    </p>
+                    <br>
+                    <h3 class="contact-heading"><b>PHONE:</b></h3>
+                    <h4 class="contact-detail"><b>+92 337 8796054</b></h4>
+                    <div class="divider"></div><br><br>
+                    <h3 class="contact-heading"><b>WHATSAPP:</b></h3>
+                    <h4 class="contact-detail"><b>+92 374 2436771</b></h4>
+                    <div class="divider"></div><br><br>
+                    <h3 class="contact-heading"><b>EMAIL:</b></h3>
+                    <h4 class="contact-detail"><b>FNM-fanimation09@gmail.com</b></h4>
+                    <div class="divider-long"></div>
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12 contact-form-column">
+                    <h2 class="contact-heading form-title-margin"><b>GET IN TOUCH</b></h2><br>
+                    <form>
+                        <div class="form-group">
+                            <input class="form-control contact-input" type="text" name="name" placeholder="Your Name here" required>
+                        </div>
+                        <div class="form-group">
+                            <input class="form-control contact-input" type="tel" name="phone" placeholder="Your Phone here" required>
+                        </div>
+                        <div class="form-group">
+                            <input class="form-control contact-input" type="text" name="subject" placeholder="Subject here" required>
+                        </div>
+                        <div class="form-group">
+                            <input class="form-control contact-input" type="email" name="email" placeholder="Your Email here" required>
+                        </div>
+                        <div class="form-group">
+                            <input class="form-control contact-input" type="text" name="address" placeholder="Your Address here" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control contact-textarea" rows="5" placeholder="Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn submit-btn">SUBMIT</button>
+                    </form>
+                </div>
+            </div>
+            <hr class="section-divider">
+            <br><br>
+            <div class="location-section">
+                <h3 class="contact-heading text-center"><b>OUR LOCATION:</b></h3>
+                <div class="divider-long center-block"></div><br><br>
+                <div class="map-responsive">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3465.066738552097!2d-95.502539!3d29.717826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640c24ba235a34f%3A0xb28f07e96caf7c2a!2s5914%20Hillcroft%20St%20b1%2C%20Houston%2C%20TX%2077036%2C%20USA!5e0!3m2!1sen!2s!4v1674110612477!5m2!1sen!2s" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JavaScript CDN and jQuery (required for Bootstrap) -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>
+			
+<footer>
+	<div class="footer">
+		<center><a href="../home.html"><img src="Group 1.png" class="logo"></a>
+		<div class="container">
+			<div class="col-md-1"></div>
+			<a href="../home.html"><div class="col-md-2 links">Home</div></a>
+			<a href="../Products/Product.html"><div class="col-md-2 links">Products</div></a>
+			<a href="../gallery.html"><div class="col-md-2 links">Gallery</div></a>
+			<a href="about.html"><div class="col-md-2 links">About Us</div></a>
+			<a href="Contact.html"><div class="col-md-2 links">Contact Us</div></a>
+		</div>			
+		<br><br>
+		<a href="https://www.facebook.com/"><img src="facebook.png" width="2.5%"></a>&nbsp;
+		<a href="https://www.instagram.com/"><img src="instagram.png" width="2.5%"></a>&nbsp;
+		<a href="https://twitter.com/?lang=en"><img src="twitter-sign.png" width="2.5%"></a>&nbsp;
+		<a href="https://pk.linkedin.com/"><img src="linkedin-logo.png" width="2.5%"></a></center>
+	</div>
+</footer>		
+		
+
+		
+
+
+</body>
+</html>
